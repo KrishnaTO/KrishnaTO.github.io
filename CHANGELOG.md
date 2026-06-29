@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.1] - 2026-06-29
+
+### Changed
+- Promoted `feature/personal-site` to `main`; the previous `main` (placeholder
+  scaffold) is preserved under the `previous-version` branch.
+- Confirmed `origin` remote points to `git@github.com:KrishnaTO/KrishnaTO.github.io.git`.
+
 ## [1.0.0] - 2026-06-28
 
 ### Added
